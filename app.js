@@ -1,0 +1,3 @@
+function amazon(){
+    print("hi");
+}
