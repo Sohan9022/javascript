@@ -9,3 +9,6 @@ const username = "abs"
 function feature(){
     
 }
+function featureB(){
+    
+}
